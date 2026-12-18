@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "RouteAssignment2/1.0.0": {
+        "runtime": {
+          "RouteAssignment2.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "RouteAssignment2/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

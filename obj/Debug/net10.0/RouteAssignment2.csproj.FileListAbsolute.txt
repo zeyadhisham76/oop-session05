@@ -1,0 +1,15 @@
+C:\Users\3B\Documents\Visual Studio 18\RouteCsharpWithoutTopLevel\RouteAssignment2\bin\Debug\net10.0\RouteAssignment2.exe
+C:\Users\3B\Documents\Visual Studio 18\RouteCsharpWithoutTopLevel\RouteAssignment2\bin\Debug\net10.0\RouteAssignment2.deps.json
+C:\Users\3B\Documents\Visual Studio 18\RouteCsharpWithoutTopLevel\RouteAssignment2\bin\Debug\net10.0\RouteAssignment2.runtimeconfig.json
+C:\Users\3B\Documents\Visual Studio 18\RouteCsharpWithoutTopLevel\RouteAssignment2\bin\Debug\net10.0\RouteAssignment2.dll
+C:\Users\3B\Documents\Visual Studio 18\RouteCsharpWithoutTopLevel\RouteAssignment2\bin\Debug\net10.0\RouteAssignment2.pdb
+C:\Users\3B\Documents\Visual Studio 18\RouteCsharpWithoutTopLevel\RouteAssignment2\obj\Debug\net10.0\RouteAssignment2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\3B\Documents\Visual Studio 18\RouteCsharpWithoutTopLevel\RouteAssignment2\obj\Debug\net10.0\RouteAssignment2.AssemblyInfoInputs.cache
+C:\Users\3B\Documents\Visual Studio 18\RouteCsharpWithoutTopLevel\RouteAssignment2\obj\Debug\net10.0\RouteAssignment2.AssemblyInfo.cs
+C:\Users\3B\Documents\Visual Studio 18\RouteCsharpWithoutTopLevel\RouteAssignment2\obj\Debug\net10.0\RouteAssignment2.csproj.CoreCompileInputs.cache
+C:\Users\3B\Documents\Visual Studio 18\RouteCsharpWithoutTopLevel\RouteAssignment2\obj\Debug\net10.0\RouteAssignment2.dll
+C:\Users\3B\Documents\Visual Studio 18\RouteCsharpWithoutTopLevel\RouteAssignment2\obj\Debug\net10.0\refint\RouteAssignment2.dll
+C:\Users\3B\Documents\Visual Studio 18\RouteCsharpWithoutTopLevel\RouteAssignment2\obj\Debug\net10.0\RouteAssignment2.pdb
+C:\Users\3B\Documents\Visual Studio 18\RouteCsharpWithoutTopLevel\RouteAssignment2\obj\Debug\net10.0\RouteAssignment2.genruntimeconfig.cache
+C:\Users\3B\Documents\Visual Studio 18\RouteCsharpWithoutTopLevel\RouteAssignment2\obj\Debug\net10.0\ref\RouteAssignment2.dll
+C:\Users\3B\Documents\Visual Studio 18\RouteCsharpWithoutTopLevel\RouteAssignment2\obj\Debug\net10.0\RouteAss.1DACAD14.Up2Date
